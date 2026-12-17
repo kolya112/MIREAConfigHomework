@@ -1,3 +1,8 @@
 <Solution>
-  <Project Path="MIREAConfigHomework/MIREAConfigHomework.csproj" />
+  <Folder Name="/src/">
+    <Project Path="src/MIREAConfigHomework/MIREAConfigHomework.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MIREAConfigHomework.Tests/MIREAConfigHomework.Tests.csproj" />
+  </Folder>
 </Solution>

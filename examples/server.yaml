@@ -1,0 +1,12 @@
+server:
+  listen: 8080
+  workers: 4
+  timeouts:
+    connect: 5
+    read: 30
+mirrors:
+- listen: 8081
+  workers: 2
+- listen: 8082
+  workers: 2
+...
