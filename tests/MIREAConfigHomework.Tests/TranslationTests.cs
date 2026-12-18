@@ -36,14 +36,14 @@ namespace MIREAConfigHomework.Tests
         [Fact]
         public void EvaluatesConstantsInDeclarationOrder()
         {
-            const string Source = """
+            const string source = """
                 NB. Константы не попадают в вывод.
                 rate := -5;
                 items := {!(rate), 9};
                 config := [items => !(items)];
                 {!(config), !(items), !(rate)} NB. Комментарий в конце.
                 """;
-            YamlNode root = ReadYaml(Source);
+            YamlNode root = ReadYaml(source);
             YamlNode expected = ReadYaml("{[items => {-5, 9}], {-5, 9}, -5}");
 
             Assert.Equal(expected, root);
